@@ -59,6 +59,16 @@ ___
 ## Skills:
 
 <picture>
+  <img
+    src="https://cataas.com/cat"
+    alt="Random Cat"
+    align="right"
+    height="200"
+    margin="50"
+  />
+</picture>
+
+<picture>
   <source
     media="(prefers-color-scheme: dark)"
     srcset="https://gitpets.fly.dev/api?username=LauraAllObe&petname=GitHub%20Pet&theme=dark&species=wolf"
