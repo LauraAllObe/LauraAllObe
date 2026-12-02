@@ -63,8 +63,7 @@ ___
     src="https://cataas.com/cat"
     alt="Random Cat"
     align="right"
-    height="200"
-    margin="50"
+    height="180"
   />
 </picture>
 
