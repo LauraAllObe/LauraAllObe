@@ -166,11 +166,11 @@ ___
     <img src="assets/topRight.gif" height="143.6"/>
   </div>
   <div>
-    <img src="assets/work.gif" height="460"/>
+    <img src="assets/work.gif" height="425"/>
     <a href="https://github.com/LauraAllObe/wakatimeReadmeStats">
-      <img src="assets/wakatimeStats.svg?v=20261202" height="460" />
+      <img src="assets/wakatimeStats.svg?v=20261202" height="425" />
     </a>
-    <img src="assets/workHome.gif" height="460"/>
+    <img src="assets/workHome.gif" height="425"/>
   </div>
   <div>
       <img src="assets/bottomLeft.gif" height="152"/>
