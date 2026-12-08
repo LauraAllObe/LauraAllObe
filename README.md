@@ -170,20 +170,20 @@ ___
   <div>
     <img src="assets/topLeft.gif" height="143.6"/>
     <a href="https://github.com/LauraAllObe/wakatimeReadmeStats">
-      <img src="assets/wakatimeRank.svg?v=20261207" height="143.6"/>
+      <img src="assets/wakatimeRank.svg?v=20261208" height="143.6"/>
     </a>
     <img src="assets/topRight.gif" height="143.6"/>
   </div>
   <div>
     <img src="assets/work.gif" height="425"/>
     <a href="https://github.com/LauraAllObe/wakatimeReadmeStats">
-      <img src="assets/wakatimeStats.svg?v=20261207" height="425" />
+      <img src="assets/wakatimeStats.svg?v=20261208" height="425" />
     </a>
     <img src="assets/workHome.gif" height="425"/>
   </div>
   <div>
       <img src="assets/bottomLeft.gif" height="152"/>
-      <img src="assets/leetcodeStats.svg?v=20261207" height="152"/>
+      <img src="assets/leetcodeStats.svg?v=20261208" height="152"/>
       <img src="assets/bottomRight.gif" height="152"/>
   </div>
 </div>
