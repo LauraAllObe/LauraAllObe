@@ -51,8 +51,8 @@
         </style>
         <div class="container">
           <div class="text">
-            <p class="question"><b>Q.</b> Why can't you use 'Soup' as your password?</p>
-            <p class="answer"><b>A.</b> Because it isn't <code>stroganoff</code> </p>
+            <p class="question"><b>Q.</b> Why was the function sad after a successful first call?</p>
+            <p class="answer"><b>A.</b> It didn’t get a callback. </p>
           </div>
         </div>
       </div>
