@@ -51,8 +51,8 @@
         </style>
         <div class="container">
           <div class="text">
-            <p class="question"><b>Q.</b> How did pirates collaborate before computers?</p>
-            <p class="answer"><b>A.</b> Pier to pier networking. </p>
+            <p class="question"><b>Q.</b> How do you help JS errors?</p>
+            <p class="answer"><b>A.</b> You <code>console</code> them! </p>
           </div>
         </div>
       </div>
